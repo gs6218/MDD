@@ -7,7 +7,8 @@ interactions:
       Accept-Encoding:
       - gzip, deflate
       Authorization:
-      - token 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
+      #- token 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
+        - token DUMMY_TOKEN
       Connection:
       - keep-alive
       User-Agent:
