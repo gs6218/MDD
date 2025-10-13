@@ -1,0 +1,11 @@
+id,number,title,user,state,created_at,closed_at,comments,open_duration_days
+3507707146,271017,Alvays error,Neroger-01,closed,2025-10-12T18:53:31+00:00,2025-10-12T18:54:51+00:00,1,0.0
+3507695086,271016,no debug,Giorubio27,open,2025-10-12T18:47:13+00:00,,0,
+3507685888,271015,Won't read a simple claude.md file,jensensvariations,closed,2025-10-12T18:38:01+00:00,2025-10-12T18:39:31+00:00,1,0.0
+3507674714,271014,Infinite extension loading issue in the latest VS Code on macOS 12.5.1,AlexanderMixalovi,open,2025-10-12T18:25:49+00:00,,0,
+3507669799,271013,Copilot waits for Git to respond.,mcyenikoylu,open,2025-10-12T18:20:57+00:00,,0,
+3507668439,271012,Copy and paste does not work between projects opened in dev containers,Shakeskeyboarde,open,2025-10-12T18:19:58+00:00,,1,
+3507666569,271011,Mobile port,Blazindude365,open,2025-10-12T18:18:44+00:00,,0,
+3507644878,271010,TypeError is inconsistent,kenglander53,open,2025-10-12T18:06:46+00:00,,0,
+3507634400,271009,Cant find GitHub Copilot: Chat option after clicking Ctrl + Shift + P,23f2001937,open,2025-10-12T18:00:57+00:00,,0,
+3507602327,271008,Did not open new terminal window to execute command,kujotx,closed,2025-10-12T17:41:24+00:00,2025-10-12T17:41:51+00:00,1,0.0
