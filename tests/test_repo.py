@@ -129,7 +129,11 @@ def test_fetch_issues_basic():
     gh_instance._repo = DummyRepo(issues=issues)
     df = fetch_issues("any/repo", state="all", max_issues=5)
     assert not df.empty
-    for col in ["id", "number", "title", "user", "state", "created_at", "closed_at", "comments", "open_duration_days"]:
+    expected_cols = [
+        "id", "number", "title", "user", "state",
+        "created_at", "closed_at", "comments", "open_duration_days"
+    ]
+    for col in expected_cols:
         assert col in df.columns
     assert all(df["created_at"].dropna().str.match(r"\d{4}-\d{2}-\d{2}T"))
     assert all((pd.isna(v) or isinstance(v, (int, float))) for v in df["open_duration_days"])
@@ -156,6 +160,7 @@ def test_fetch_issues_excludes_prs():
     gh_instance._repo = DummyRepo(issues=issues)
     df = fetch_issues("any/repo", state="all", max_issues=10)
     assert not df.empty
+    # Ensure PRs are skipped
     assert "pull_request" not in df.columns
 
 

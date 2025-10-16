@@ -1,0 +1,11 @@
+sha,author,email,date,message
+859fe62377b371d77704888dd2665a3400031a50,Benjamin Pasero,benjamin.pasero@gmail.com,2025-10-11T19:05:22+00:00,debt - apply action runner properly for `DropdownWithDefaultActionViewItem` (#270927)
+da5341960035abab03944ad203c9f74136164c43,Tyler James Leonhardt,2644648+TylerLeonhardt@users.noreply.github.com,2025-10-11T18:50:44+00:00,Add myself to CODENOTIFY & a helpful prompt file (#270918)
+6412b1d8f5e6ee5a10265807e863256c3e2c09ef,Benjamin Pasero,benjamin.pasero@gmail.com,2025-10-11T18:10:44+00:00,"chat - give a proper name to the file that provides ""New..."" chat actions (#270899)"
+57b3363cd81d7159e49b5156c011eb6266d9ce77,Benjamin Pasero,benjamin.pasero@gmail.com,2025-10-11T18:09:13+00:00,chat - less use of agent name (#270897)
+8818bb339f8bbd11d565bc8016a265ec70e66c10,Benjamin Pasero,benjamin.pasero@gmail.com,2025-10-11T18:00:54+00:00,chat - fix height compute of tree (#270876)
+5f881010a0871ab02c145eac646397a8d78ac3a7,Dmitriy Vasyura,dmitriv@microsoft.com,2025-10-11T06:55:15+00:00,"Add setting to turn off ""Ask GitHub Copilot"" option in command palette (#270458)"
+4dbe01368ca21862cb619daddf52313d34a69341,Tyler James Leonhardt,2644648+TylerLeonhardt@users.noreply.github.com,2025-10-10T23:46:52+00:00,Use setTimeout0 to defer setting Count til element is fully shown for now (#270825)
+ca9fa4fbac6ac2ae8ff4aeb65a160a849a09223a,Megan Rogge,merogge@microsoft.com,2025-10-10T21:07:07+00:00,prevent right prompt from being considered ghost text (#269732)
+32064a768b4ce5fcd6d154dca1414ec817d12e82,Tyler James Leonhardt,2644648+TylerLeonhardt@users.noreply.github.com,2025-10-10T20:48:30+00:00,Move Authorization Server Metadata fetching to oauth.ts (#270797)
+fe61d4ae715f63dff7090f8bfe1b4183940f7a9e,Dmitriy Vasyura,dmitriv@microsoft.com,2025-10-10T20:32:59+00:00,Merge pull request #270815 from microsoft/dev/dmitriv/fix-59826
